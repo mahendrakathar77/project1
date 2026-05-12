@@ -1,0 +1,559 @@
+body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 10px;
+            position: sticky;
+            z-index: 50;
+        }
+        .menu{
+            display: flex;
+            align-items: center;
+            width: 60px;
+            height: 60px;
+            background-color: aqua;
+        }
+        .brand{
+            font-size: 60px;
+            color: gray;
+            font-weight: bold;
+         }
+        .hero{
+            background-image: url(bg1.jpg) ;
+            background-size: cover;
+            height: 100vh;
+            padding-top: 100px;
+            padding-left: 50px;
+            padding-right: 50px;
+            position: relative;
+        }
+        .card{
+            background-color: white;
+            width: 500px;
+            height: 600px;
+            padding-top: 50px;
+            padding-left: 50px;
+            padding-bottom: 10px;
+            position: absolute;
+
+        }
+        .circle{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: orange;
+            position: relative;
+        }
+        .card-heading{
+            font-size: 70px;
+            font-weight: 300;
+            margin-top: 20px;
+
+        }
+        .card-btn{
+            border: none;
+            background-color: orange;
+            color: white;
+            text-transform: uppercase;
+            padding: 20px 40px;
+            font-weight: 800;
+            display: inline-block;
+            text-decoration: none   ;
+
+        }
+        .card-btn:hover{
+            background-color: black;
+            color: white;
+        }
+        .service{
+            width: 1397px;
+            height: 1580px;
+            background-size: cover;
+            background-color: antiquewhite;
+            position: absolute;
+            padding: 50px;
+            padding-left: 50px;
+        }
+        .service-h1{
+            text-align: center;
+            font-weight: 1000;
+            font-size: 50px;
+            position: relative;
+            background-size: cover;
+        }
+        .development{
+            display: flex;
+            justify-content: space-around;
+            padding-top: 50px;
+            position: absolute;
+            display: flex;
+            align-items: center;
+        }
+        .box1, .box2, .box3, .box4{
+            width: 200px;
+            height: 400px;
+            background-color: white;
+            padding: 50px 30px;
+            margin: 20px 35px;
+            align-items: first baseline
+            position: absolute;
+        }
+        .heding1, .heding2, .heding3, .heding4{
+            font-size: 25px ;
+            font-weight: 1000;
+            margin-top: 20px;
+            position: relative;
+            color: rgb(209, 114, 13)
+        }
+        .contant1, .contant2, .contant3, .contant4{
+            font-size: 25px;
+            font-weight: 300;
+            margin-top: 20px;
+            position: relative;
+        }
+        .box5{
+            width: 750px;
+            height: 400px;
+            background-color: rgb(229, 122, 33);
+            margin-top: 650px;
+            margin-left:-50px;
+        }
+        .box6{
+            width: 750px;
+            height: 350px;
+            background-color: white;
+            margin-top: -250px;
+            margin-left: 697px;
+        }
+        .box7{
+            background-image: url(gh-min.jpg);
+            background-color: white;
+            height: 600px;
+            width: 600px;
+            margin-left: 200px;
+            margin-top: -450px;
+            background-size: cover;
+        }
+        .box8{
+            background-color: rgb(229, 122, 33);
+            height: 500px;
+            width: 300px;
+            margin-left: 600px;
+            margin-top: -300px;
+        }
+        .box9{
+            background-color: rgb(36, 31, 31);
+            height: 400px;
+            width: 550px;
+            margin-left: 700px;
+            margin-top: -450px;
+            padding-top: 30px ;
+            padding-left: 20px;
+            padding-bottom: 30px;
+            color: white;
+        }
+        .heder{
+            font-size: 20px;
+            font-weight: 500px;
+        }
+        .matter{
+            font-size: 65px;
+            font-weight: 500px;
+        }
+        .link{
+            font-size: 20px;
+            font-weight: 300px;
+            margin-bottom: 10px;
+        }
+        .work{
+            background-image: url(seat.jpg);
+            height: 1000px;
+            width: 1448px;
+            position: relative;
+            margin-top: 1678px;
+            padding-left: 50px;
+        }
+        .text1{
+            font-size: 75px;
+            text-align: center;
+            font-weight: 700;
+            color: white;
+            margin-left: 100px;
+            margin-right: 200px;
+        }
+        .boxes{
+            height: 500px;
+            width: 1250px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            align-content: center;
+            margin-left: 70px;
+            margin-top: 50px;
+        }
+        .box10, .box11, .box12, .box13{
+            background-color: white;
+            height: 400px;
+            width: 250px;
+            display: flex;
+            margin-left: 50px;
+            position: relative;
+        }
+        .head{
+            size: 20px;
+            margin-left: 10px;
+            color: darkorange;
+        }
+        .order1{
+            align-items: center;
+            height: 200px;
+            width: 200px;
+            font-size: 20px;
+            margin-top: 100px;
+            margin-left: 30px;
+            position: absolute;
+        }
+        .link3{
+            height: 50px;
+            color: white;
+            font-size: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .we-do{
+            background-color: white;
+            height: 850px;
+            width: 1495px;
+            position: relative;
+            z-index: 1;
+        }
+        .box14{
+            background-color: rgb(252, 112, 5);
+            background-size: cover;
+            height: 850px;
+            width: 400px;
+            margin-left: 600px;
+            z-index: 2;
+        }
+        
+        .box15{
+            background-color: white;
+            background-size: cover;
+            height: 300px;
+            width: 300px;
+            margin-top: -750px;
+            margin-left: 100px;
+            z-index: 3;
+            position: relative;
+            border: 1px solid white;
+        }
+        .do{
+            font-size: 25px;
+            color: black;
+            position: absolute;
+            margin-top: 20px;
+        }
+        .para1{
+            font-size: 17px;
+            color: black;
+            position:absolute;
+            margin-top: 100px;
+            text-align: left;
+        }
+        .link2{
+            margin-top: 250px;
+        }
+        .link1{
+            color: blue;
+        }
+        .box16{
+            background-image: url(wallsticky.jpg);
+            background-size: cover;
+            height: 300px;
+            width: 300px;
+            margin-top: -300px;
+            margin-left: 350px;
+            z-index: 3;
+        }
+        .box17{
+            background-image: url(mockup.jpg);
+            background-size: cover;
+            height: 300px;
+            width: 300px;
+            margin-top: 50px;
+            margin-left: 00px;
+            z-index: 3;
+        }
+        .box18{
+            background-image: url(frant\ face.jpg);
+            background-size: cover;
+            height: 300px;
+            width: 300px;
+            margin-top: -300px;
+            margin-left: 350px;
+            z-index: 3;
+        }
+        .box19{
+            background-image: url(man.jpg);
+            background-size: 100% 100%;
+            height: 650px;
+            width: 650px;
+            margin-top: -650px;
+            margin-left: 700px;
+            z-index: 3;
+        }
+        .team{
+            width: 1495px;
+            height: 800px;
+            background-color: rgb(85, 73, 73);
+            margin-top: -50px;
+            padding-top: 50px;
+        }
+        .team-header{
+            font-size: 80px;
+            text-align: center;
+            color: rgb(255, 102, 0);
+        }
+        .boxy{
+            height: 550px;
+            width: 1300px;
+            margin-left: 100px;
+            margin-top: -50px;
+            z-index: 2;
+            display: flex;
+            gap: 30px;
+            z-index: 2;
+        }
+        .box20, .box21, .box22, .box23{
+            height: 550px;
+            width: 250px;
+            z-index: 3;
+            background-color: white;
+            align-items: center;
+            z-index: 3;
+            padding-left: 50px;
+            padding-top: 50px;
+        }
+         .circle-photo1{
+            height: 200px;
+            width: 200px;
+            background-image: url(firstimploy.jpg);
+            border-radius: 50%;
+            z-index: 4;
+            border: 5px solid rgb(255, 89, 0);
+        }
+        .circle-photo2{
+            background-image: url(secontimploy.jpg);
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            z-index: 4;
+            border: 5px solid rgb(255, 89, 0);
+        }
+        .circle-photo3{
+            background-image: url(webdeveloper.jpg);
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            z-index: 4;
+            border: 5px solid rgb(255, 89, 0);
+        }
+        .circle-photo4{
+            background-image: url(webdesigner.jpg);
+            background-size: 300px 200px;
+            background-position: center;
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            z-index: 4;
+            border: 5px solid rgb(255, 89, 0);
+        }
+        .name{
+            font-size: 20px;
+            width: 200px;
+            margin-top: 50px;
+            text-align: center;
+            z-index: 5;
+        }
+        .info{
+            width: 80%;
+            font-size: 16px;
+            text-align: center;
+        }
+        .namepost{
+            font-size: 20px;
+            margin-left: 40px;
+            margin-top: 20px;
+        }
+        .icon{
+            display: inline-block;
+        }
+        .history{
+            background-image:url(bg2.jpg);
+            height:350px;
+            display:flex;
+            justify-content:space-around;  
+            align-items:center;        
+        }
+        .boxy1{
+            height: 300px;
+            width: 90%;
+            align-items: center;
+            z-index: 2;
+            display: flex;
+        }
+        .box24, .box25, .box26, .box27{
+            height: 250px;
+            width: 250px;
+            text-align: center;
+            margin-top: 20px;
+            margin-left: 60px;
+            background: transparent;
+            display: flex;
+            background-color: rgb(67, 68, 68);
+            z-index: 3;
+            position: relative;
+        }
+        .circle1, .circle2, .circle3, .circle4{
+            height: 120px;
+            width: 160px;
+            text-align: center;
+            font-size: 50px;
+            font-weight: bold;
+            color: white;
+            padding-top: 45px;
+            border-radius: 50%;
+            background-color: rgb(230, 111, 6);
+            margin-left: 50px;
+            margin-top: 20px;
+        }
+        .content{
+            position: absolute;
+            width: 250px;
+            color: whi;
+            margin: 0;
+            font-size: 25px;
+            margin-top: 200px;
+            text-align: center;
+
+        }
+        .project{
+            height: 800px;
+            width: 1500px;
+            z-index: 1;
+            position: absolute;
+        }
+        .box28{
+            height: 500px;
+            width: 500px;
+            margin-top: 50px;
+            margin-left: 150px;
+            background-color: rgb(243, 137, 7);
+            z-index: 2;
+            position: relative;
+        }
+        .box29{
+            width: 700px;
+            height: 600px;
+            margin-top: -550px;
+            margin-left: 500px;
+            background-color: rgb(69, 69, 69);
+            z-index: 3;
+            position: relative;
+            padding-left: 250px;
+            padding-top: 150px;
+        }
+        .box34{
+            height: 250px;
+            width: 350px;
+            text-align: left;
+            z-index: 4;
+            font-size: 60px;
+            font-weight: 1000;
+            color: white;
+        }
+        .box35{
+            font-size: large;
+            width: 450px;
+            color: white;
+            margin-top: 30px;
+        }
+        .box30{
+            background-image: url(frantimg.jpg);
+            margin-top: -650px;
+            margin-left: 200px;
+            background-position: center;
+            background-size: cover;
+            width: 500px;
+            height: 650px;
+            position: relative;
+            z-index: 4;
+        }
+        .last{
+            height: 700px;
+            width: 1495;
+            background-color: rgb(50, 43, 43);
+            margin-top: 800px;
+            padding-top: 50px;
+            position: relative;
+        }
+        .location{
+            height: 450px;
+            width: 500px;
+            background-color: black(184, 90, 90);
+            margin-left: 250px;
+            position: absolute;
+            padding-top: 100px;
+        }
+        .textheader{
+            font-size: 25px;
+            font-weight: 1200px;
+            color: white;
+            padding-bottom: 100px;
+        }
+        .add{
+            font-size: 20px;
+            color: white;
+        }
+        .box31{
+            height: 600px;
+            width: 450px;
+            background-color: rgb(255, 128, 0);
+            margin-left: 800px;
+            margin-top: 00pxx;
+            position: absolute;
+            padding-top: 50px;
+        }
+        .box32{
+            text-align: center;
+            font-size: 30px;
+            height: 250px;
+        }
+         .holder{
+            height: 50px;
+            width: 400px;
+        }   
+        .box33{
+            height: 200px; 
+            text-align: center;
+        }
+        .holder1{
+            width: 400px;
+            height: 150px;
+            text-align: left;
+        }
+        .button{
+            text-align: center;
+        }
+        .card-bt{
+            border: none;
+            background-color: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+            text-transform: uppercase;
+            padding: 20px 40px;
+            font-weight: 800;
+            display: inline-block;
+            text-decoration: none   ;
